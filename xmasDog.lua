@@ -1,3 +1,5 @@
+-- Another test
+
 local Event = game:GetService("ReplicatedStorage")["shared/network@GlobalEvents"].SaveCardProgress
     Event:FireServer(
         "roll",
